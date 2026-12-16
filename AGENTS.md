@@ -10,7 +10,7 @@ Personal expense tracker: add, list and delete expenses, with summary cards. Sin
 - Import alias: `@/*` → project root
 
 ## Commands
-- `npm install` — no lockfile committed yet
+- `npm install` — `package-lock.json` is committed; keep it in sync
 - `npm run dev` — dev server on http://localhost:3000
 - `npm run build` / `npm run lint`
 - No tests exist yet.
@@ -26,9 +26,6 @@ Personal expense tracker: add, list and delete expenses, with summary cards. Sin
 - Components using hooks or NextUI need `"use client"`.
 - New category: update `Category`, `CATEGORIES` and `CATEGORY_COLORS` together.
 - Changing the `Expense` shape breaks data already in users' localStorage — handle migration.
-
-## Known issue
-- `next.config.ts` is only supported from Next.js 15; on 14.2 `next dev`/`build` will fail. Rename to `next.config.mjs` (or upgrade Next) before running.
 
 ## Workflow
 - `git pull` before starting. Work on a branch and open a PR into `main`; don't push to `main` directly.
